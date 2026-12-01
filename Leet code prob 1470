@@ -1,0 +1,14 @@
+class Solution {
+    public int[] shuffle(int[] nums, int n) {
+        int[] r = new int[2 * n]; //whenever there is indexing[] we are taking an array
+        int first_array1 = 0; // taking the first element from array 1
+        int first_array2 = n; // taking the first element from array 2
+        for (int c = 0; c < 2 * n; c += 2) {
+            r[c] = nums[first_array1];
+            r[c + 1] = nums[first_array2];
+            first_array1 += 1;
+            first_array2 += 1;
+        }
+        return r;        
+    }
+}
