@@ -1,0 +1,15 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int rows = 7;
+
+      for (int i = 1; i <= rows; i++){
+        for (int j = 1; j <= i; j++) { // we use 2 for loop because we need rows and columns
+          System.out.print(" * "); // printf alternative
+        }
+        System.out.println();
+      }
+      
+    }
+}
