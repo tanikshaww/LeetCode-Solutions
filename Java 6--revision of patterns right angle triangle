@@ -1,15 +1,23 @@
-import java.util.*;
+import java.util.Scanner; 
 
-public class Main {
+public class RightTriangle {
     public static void main(String[] args) {
-      int rows = 7;
+        
+        Scanner scanner = new Scanner(System.in);
 
-      for (int i = 1; i <= rows; i++){
-        for (int j = 1; j <= i; j++) { // we use 2 for loop because we need rows and columns
-          System.out.print(" * "); // printf alternative
-        }
-        System.out.println();
-      }
+        System.out.print("");
       
+        int rows = scanner.nextInt();
+
+        
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+        
+        scanner.close();
     }
 }
