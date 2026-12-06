@@ -1,0 +1,12 @@
+public class SquareCalculator {
+
+    public static void printSquare(int no) {
+        int square = no * no;
+        System.out.println(square);
+    }
+
+    public static void main(String[] args) {
+        // Test case from the example (Outputs: 25)
+        printSquare(5);
+    }
+}
